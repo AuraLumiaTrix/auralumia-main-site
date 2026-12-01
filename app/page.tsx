@@ -3,6 +3,13 @@ import Link from "next/link";
 import { WoundExplorer } from "@/components/wound-explorer";
 import { links } from "@/lib/site-content";
 
+const heroPaths = [
+  { label: "Erst mal herausfinden, was mich beschäftigt", href: links.navigator, external: true },
+  { label: "Meine Me-Time mit Tarot, Meditation und Journaling gestalten", href: "/angebote" },
+  { label: "Mich persönlich begleiten lassen", href: "/mentoring#blueprint" },
+  { label: "Die Methode erlernen", href: "/mentoring#circle-programm" },
+];
+
 const journey = [
   { no: "01", title: "Kostenloser Navigator", text: "Erkenne, welche Glaubenssätze deinen Raum belegen und welcher Bedürfnis-Typ du bist.", href: links.navigator, external: true, image: "/products/somatic-karma-navigator-premium-flatlay.png", action: "Navigator starten" },
   { no: "02", title: "Erfüllungspakete", text: "Wähle aus sensitiven Meditationen, Affirmationen und Ritualanleitungen, transformierendem Journaling, begleitenden Apps und empowernden Onlinekursen zur Selbstermächtigung.", href: "/angebote", image: "/products/product-lilith-sinnlichkeit.jpg", action: "Angebote ansehen" },
@@ -21,17 +28,40 @@ export default function Home() {
     <div className="landing-home">
       <section className="about-home about-home-hero" aria-labelledby="about-home-title">
         <div className="about-home-inner shell">
-          <h1 id="about-home-title" className="about-home-accessible-title">Willkommen in einer weiblich sensitiven Ära von Spiritualität</h1>
-          <div className="about-home-portrait"><Image src="/about/home-hero-auralumia.png" alt="Jennifer Olivia Kindereit, Gründerin von AuraLumia®" fill priority sizes="(max-width: 760px) 100vw, 760px" /></div>
+          <div className="about-home-portrait"><Image src="/about/home-hero-auralumia.png" alt="Jennifer Olivia Kindereit, Gründerin von AuraLumia®. Willkommen in einer weiblich sensitiven Ära von Spiritualität." fill priority sizes="(max-width: 760px) 100vw, 520px" /></div>
           <div className="about-home-copy">
-            <Link className="landing-button landing-button-primary about-home-journey-button" href="/angebote">Jetzt Reise beginnen</Link>
-            <div className="about-home-text-card">
-              <h2 className="about-home-introduction">Hallo, ich bin <span className="about-home-name">Jennifer Olivia.</span></h2>
-              <p className="about-home-belief">Ich glaube zutiefst daran, dass jeder Mensch heil und ganz wird, wenn er sich selbst findet.</p>
-              <p className="about-home-mantra">„ICH BIN GANZ. ICH BIN HEIL. ICH BIN ENDLICH BEI MIR SELBST ANGEKOMMEN.“</p>
-              <p className="about-home-hand">Mit AuraLumia® möchte ich dir liebevoll meine Hand reichen, damit du deinen Weg nicht allein gehen musst.</p>
+            <h1 id="about-home-title">Verstehe, warum du immer wieder in alte Muster gerätst.</h1>
+            <ul className="about-home-questions">
+              <li>Du sagst Ja, obwohl du Nein meinst?</li>
+              <li>Du trägst viel für andere und merkst erst spät, was du selbst brauchst?</li>
+              <li>Oder du hast vielleicht ein schlechtes Gewissen, sobald du dir etwas Gutes erlaubst?</li>
+            </ul>
+            <p className="about-home-introduction">Hallo, ich bin <strong>Jennifer Olivia</strong>, spirituelle Mentorin und Entwicklerin von Somatic Karma®.</p>
+            <p className="about-home-guidance">Mit Körperwahrnehmung, Astrologie und Tarot begleite ich Frauen dabei, wiederkehrende Muster zu erkennen, ihre Bedürfnisse ernster zu nehmen und im Alltag bewusster zu entscheiden.</p>
+            <div className="about-home-test">
+              <a className="landing-button landing-button-primary" href={links.navigator} target="_blank" rel="noopener noreferrer" aria-describedby="about-home-test-details">Kostenlosen Selbsttest starten</a>
+              <p id="about-home-test-details">Ca. 6 Minuten · Persönliche Auswertung als PDF per E-Mail</p>
             </div>
           </div>
+        </div>
+        <div className="about-home-followup shell">
+          <div className="about-home-beliefs">
+            <p className="about-home-belief">Ich glaube zutiefst daran, dass jeder Mensch heil und ganz wird, wenn er sich selbst findet.</p>
+            <p className="about-home-mantra">„ICH BIN GANZ. ICH BIN HEIL. ICH BIN ENDLICH BEI MIR SELBST ANGEKOMMEN.“</p>
+            <p className="about-home-hand">Mit AuraLumia® möchte ich dir liebevoll meine Hand reichen, damit du deinen Weg nicht allein gehen musst.</p>
+          </div>
+          <nav className="about-home-paths" aria-label="Dein Einstieg bei AuraLumia">
+            <ul>
+              {heroPaths.map(({ label, href, external }) => {
+                const content = <>{label}<span aria-hidden="true">›</span></>;
+                return (
+                  <li key={href}>
+                    {external ? <a href={href} target="_blank" rel="noopener noreferrer">{content}</a> : <Link href={href}>{content}</Link>}
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
         </div>
       </section>
 

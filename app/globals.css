@@ -1286,56 +1286,38 @@ p { margin:0; }
 .podcast-home-art img { object-fit:contain; filter:drop-shadow(0 24px 28px rgba(65,51,52,.2)); transition:transform .3s ease; }
 .podcast-home-art:hover img { transform:translateY(-4px); }
 
-.about-home { overflow:hidden; padding:0; background:#fff; }
-.about-home-inner { position:relative; display:flex; flex-direction:column; align-items:center; padding-bottom:104px; }
-.about-home-accessible-title { position:absolute; width:1px; height:1px; overflow:hidden; margin:-1px; padding:0; border:0; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
-.about-home-portrait { position:relative; width:min(100%,760px); aspect-ratio:3/5; }
-.about-home-portrait img { object-fit:cover; object-position:center top; border-radius:0; box-shadow:none; }
-.about-home-portrait::after { display:none; }
-.about-home-copy { position:relative; z-index:2; width:100%; max-width:680px; min-width:0; margin-top:-205px; padding:0; }
-.about-home-name { display:block; width:max-content; max-width:100%; margin-top:.08em; font-family:"Have Heart One","Brush Script MT","Segoe Script",cursive; font-size:.83em; font-style:italic; font-weight:400; letter-spacing:.01em; line-height:1.05; transform:rotate(-3.5deg); transform-origin:left center; }
-.about-home-text-card { max-width:680px; margin-top:0; padding:34px 36px 28px; border:1px solid rgba(145,115,110,.14); border-radius:24px; background:rgba(255,255,255,.9); box-shadow:0 24px 58px rgba(92,66,69,.12); text-align:center; -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); }
-.about-home-journey-button { width:max-content; margin:0 auto 18px; }
-.about-home-introduction { color:var(--landing-ink); font-size:clamp(3.45rem,5vw,5.4rem); }
-.about-home-text-card > p { color:var(--landing-muted); font-size:var(--reading-size); line-height:1.75; }
-.about-home-text-card > .about-home-introduction + p { margin-top:24px; }
-.about-home-text-card > p + p { margin-top:17px; }
-.about-home-text-card > .about-home-mantra { color:#765d69; font-family:var(--serif); font-size:clamp(1.22rem,1.65vw,1.62rem); font-weight:600; letter-spacing:.045em; line-height:1.3; }
-.about-home-text-card > :is(.about-home-belief,.about-home-hand) { color:var(--landing-ink); font-family:var(--serif); font-size:clamp(1.42rem,2vw,1.95rem); line-height:1.22; }
-.about-home-copy ul { display:grid; grid-template-columns:1fr 1fr; gap:0 25px; margin:24px 0 0; padding:0; list-style:none; }
-.about-home-copy li { padding:12px 0; border-bottom:1px solid rgba(103,81,79,.14); color:var(--landing-muted); font-size:var(--reading-size); }
-.about-home-copy li::before { margin-right:9px; color:#b49483; content:"✦"; }
+.about-home { overflow:hidden; background:#fff; }
+.about-home-inner { position:relative; display:flex; flex-direction:column; align-items:center; padding-bottom:clamp(36px,5vw,68px); }
+.about-home-portrait { position:relative; width:min(100%,520px); aspect-ratio:3/5; }
+.about-home-portrait img { object-fit:cover; object-position:center top; }
+.about-home-copy { position:relative; z-index:2; width:100%; min-width:0; color:var(--landing-muted); font-size:var(--reading-size); line-height:1.7; }
+.about-home-copy h1 { font-size:clamp(2.6rem,4.35vw,4.55rem); line-height:.99; text-wrap:balance; }
+.about-home-questions { display:grid; gap:9px; margin:clamp(20px,2.4vw,32px) 0 0; padding:0; list-style:none; }
+.about-home-questions li { position:relative; padding-left:22px; }
+.about-home-questions li::before { position:absolute; left:0; color:var(--landing-gold); content:"✦"; }
+.about-home-copy .about-home-introduction { margin-top:clamp(20px,2.4vw,32px); color:var(--landing-ink); }
+.about-home-introduction strong { font-weight:800; }
+.about-home-guidance { margin-top:10px; }
+.about-home-test { margin-top:clamp(20px,2.4vw,30px); }
+.about-home-test a { padding-inline:clamp(12px,4vw,24px); }
+.about-home-test p { margin-top:10px; color:var(--landing-muted); line-height:1.5; }
+.about-home-followup { max-width:940px; padding-bottom:clamp(66px,8vw,104px); }
+.about-home-beliefs { display:grid; max-width:670px; gap:15px; margin-inline:auto; padding-top:clamp(24px,3vw,40px); border-top:1px solid rgba(145,115,110,.18); text-align:center; }
+.about-home-beliefs > p { font-family:var(--serif); font-size:clamp(1.43rem,2vw,1.9rem); line-height:1.22; text-wrap:balance; }
+.about-home-beliefs > .about-home-mantra { color:#765d69; font-size:clamp(1.15rem,1.6vw,1.45rem); font-weight:600; letter-spacing:.045em; line-height:1.3; }
+.about-home-paths ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:clamp(26px,4vw,44px) 0 0; padding:0; list-style:none; }
+.about-home-paths a { display:flex; min-height:66px; height:100%; align-items:center; justify-content:space-between; gap:16px; padding:14px 20px; border:1px solid rgba(145,115,110,.25); border-radius:17px; background:linear-gradient(125deg,#fffdfb,#f5eaf0); color:var(--landing-plum); font-size:var(--reading-size); font-weight:700; line-height:1.45; }
+.about-home-paths a:hover { border-color:var(--landing-plum); background:var(--landing-lilac); }
+.about-home-paths a span { flex:none; font-size:1.65rem; line-height:1; }
+.about-home a:focus-visible { outline:2px solid var(--landing-plum); outline-offset:3px; }
 
 @media (min-width:761px) {
   .about-home { background:linear-gradient(105deg,#fff 0%,#fff 42%,#f8f0f3 100%); }
-  .about-home-inner {
-    display:grid;
-    grid-template-columns:minmax(0,1.04fr) minmax(360px,.96fr);
-    align-items:center;
-    gap:0;
-    padding-block:64px 96px;
-  }
+  .about-home-inner { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); align-items:center; gap:clamp(22px,3vw,48px); padding-top:clamp(30px,4vw,58px); }
   .about-home-portrait {
-    z-index:0;
-    width:calc(100% + clamp(38px,5vw,76px));
-    max-width:520px;
-    justify-self:start;
+    aspect-ratio:3/4;
     -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 84%,rgba(0,0,0,.72) 91%,transparent 100%);
     mask-image:linear-gradient(90deg,#000 0%,#000 84%,rgba(0,0,0,.72) 91%,transparent 100%);
-  }
-  .about-home-copy { z-index:2; display:grid; width:100%; max-width:none; align-content:center; margin-top:0; margin-left:clamp(-32px,-2.2vw,-18px); }
-  .about-home-introduction { font-size:clamp(3.45rem,4.2vw,4.8rem); }
-  .about-home-journey-button { order:2; margin:10px 0 0 clamp(28px,3.2vw,52px); }
-  .about-home-text-card {
-    order:1;
-    max-width:none;
-    padding:clamp(30px,4.2vw,58px) 28px 24px clamp(28px,3.2vw,52px);
-    border:0;
-    background:transparent;
-    box-shadow:none;
-    text-align:left;
-    -webkit-backdrop-filter:none;
-    backdrop-filter:none;
   }
 
   .podcast-hero {
@@ -1451,17 +1433,11 @@ p { margin:0; }
   .podcast-home-copy h2 { font-size:clamp(3rem,13vw,4.2rem); }
   .podcast-home-art { width:100%; height:min(84vw,420px); margin-left:0; }
   .landing-hero-relocated .landing-hero-inner { gap:0; padding-block:80px 88px; }
-  .about-home-inner { min-height:0; gap:0; padding-bottom:72px; }
-  .about-home-portrait { width:100vw; flex:none; align-self:center; margin-inline:0; }
-  .about-home-portrait img { object-position:center top; border-radius:0; box-shadow:none; }
-  .about-home-copy { margin-top:clamp(-320px,-42vw,-134px); padding:0; }
-  .about-home-journey-button { display:flex; width:min(100%,320px); margin:-10px auto 28px; }
-  .about-home-introduction { font-size:clamp(3.2rem,14vw,4.5rem); }
-  .about-home-name { width:max-content; max-width:none; margin:.13em auto 0; color:var(--landing-ink); font-family:"Have Heart One","Brush Script MT","Segoe Script",cursive; font-size:.68em; letter-spacing:-.01em; transform:rotate(-2.5deg); transform-origin:center; white-space:nowrap; }
-  .about-home-text-card { margin-top:2px; padding:27px 23px 23px; border-radius:20px; background:rgba(255,255,255,.94); box-shadow:0 18px 44px rgba(92,66,69,.13); }
-  .about-home-text-card > p { font-size:var(--reading-size); line-height:1.72; }
-  .about-home-text-card > :is(.about-home-belief,.about-home-hand) { font-size:clamp(1.38rem,6.6vw,1.75rem); }
-  .about-home-copy ul { grid-template-columns:1fr; }
+  .about-home-portrait { width:100vw; max-width:none; }
+  .about-home-copy { max-width:600px; margin-top:clamp(-320px,-42vw,-134px); padding:clamp(22px,6vw,32px); border:1px solid rgba(145,115,110,.14); border-radius:20px; background:rgba(255,255,255,.94); box-shadow:0 18px 44px rgba(92,66,69,.13); }
+  .about-home-copy h1 { font-size:clamp(2.4rem,9vw,3.8rem); }
+  .about-home-test p { text-align:center; }
+  .about-home-paths ul { grid-template-columns:1fr; }
   .voices-grid article { min-height:285px; padding:28px; }
   .voices-grid blockquote { font-size:1.45rem; }
   .home-final-cta { min-height:530px; }
