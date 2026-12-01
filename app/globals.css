@@ -1495,6 +1495,7 @@ p { margin:0; }
 
 .sk-wounds { padding-block:80px 88px; scroll-margin-top:100px; background:#fffdfa; }
 .sk-wound-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:17px; }
+.sk-wound-disclaimer { max-width:760px; margin:24px auto 0; font-size:.875rem; line-height:1.55; text-align:center; }
 .sk-wound-card { display:flex; min-height:470px; flex-direction:column; align-items:center; padding:31px 25px 27px; border:1px solid var(--sk-line); border-radius:28px; background:linear-gradient(180deg,rgba(246,235,235,.88),rgba(255,252,248,.96)); box-shadow:0 15px 45px rgba(105,76,77,.06); scroll-margin-top:115px; text-align:center; }
 .sk-wound-card:nth-child(2) { background:linear-gradient(180deg,rgba(238,232,244,.95),rgba(255,252,248,.96)); }
 .sk-wound-card:nth-child(3) { background:linear-gradient(180deg,rgba(248,229,228,.98),rgba(255,252,248,.96)); }

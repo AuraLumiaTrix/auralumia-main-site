@@ -13,6 +13,7 @@ const wounds = [
     id: "schuldnarbe",
     title: "Schuldnarbe",
     need: "Lustgewinn / Unlustvermeidung",
+    cardNeed: "Lebensfreude",
     subtitle: "Vom verbotenen Genuss zur wahren Fülle",
     symbol: "/somatic-karma/symbol-schuldnarbe.png",
     triad: "/somatic-karma/triad-schuldnarbe-popup-transparent.png",
@@ -36,6 +37,7 @@ const wounds = [
     id: "geschwisternarbe",
     title: "Geschwisternarbe",
     need: "Selbstwerterhöhung / Selbstwertschutz",
+    cardNeed: "Selbstwert",
     subtitle: "Vom Konkurrenzdruck zur eigenen Strahlkraft",
     symbol: "/somatic-karma/symbol-geschwisternarbe.png",
     triad: "/somatic-karma/triad-geschwisternarbe-popup-transparent.png",
@@ -82,6 +84,7 @@ const wounds = [
     id: "vaternarbe",
     title: "Vaternarbe",
     need: "Orientierung / Kontrolle",
+    cardNeed: "Orientierung",
     subtitle: "Vom inneren Rebell zur gelebten Selbstbestimmung",
     symbol: "/somatic-karma/symbol-vaternarbe.png",
     triad: "/somatic-karma/triad-vaternarbe-popup-transparent.png",
@@ -225,7 +228,7 @@ export function WoundExplorer({ variant }: WoundExplorerProps) {
             <article className="sk-wound-card" id={wound.id} key={wound.id}>
               <Image className="sk-wound-symbol" src={wound.symbol} alt="" width={1122} height={1402} sizes="150px" />
               <h3>{wound.title}</h3>
-              <strong>{wound.need}</strong>
+              <strong>{"cardNeed" in wound ? wound.cardNeed : wound.need}</strong>
               <p>{wound.methodText}</p>
               <button className="sk-wound-more" type="button" onClick={(event) => openModal(index, event)} aria-haspopup="dialog">
                 Mehr erfahren

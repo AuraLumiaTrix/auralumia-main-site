@@ -107,9 +107,10 @@ export default function SomaticKarmaPage() {
           <div className="sk-heading sk-heading-centered">
             <p className="sk-kicker">DIE VIER NARBEN</p>
             <h2 id="sk-wounds-title">Was ist Somatic Karma®?</h2>
-            <p>Aus unseren menschlichen Grundbedürfnissen ergeben sich aus Sicht der Astrologie vier karmische Planetennarben. Sie sind spirituelle und mentale Reflexionsfelder, die uns dazu einladen, wiederkehrende Erfahrungen bewusster wahrzunehmen und einzuordnen.</p>
+            <p>Aus unseren menschlichen Grundbedürfnissen ergeben sich aus Sicht der Astrologie vier karmische Planetennarben. Sie sind spirituelle und mentale Reflexionsfelder, die uns im Coaching dazu einladen, wiederkehrende Erfahrungen bewusster wahrzunehmen und einzuordnen.</p>
           </div>
           <WoundExplorer variant="method" />
+          <p className="sk-wound-disclaimer">Spirituelle Reflexion und Coaching ersetzen keine medizinische, psychologische oder therapeutische Diagnose oder Behandlung.</p>
         </div>
       </section>
 
