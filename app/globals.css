@@ -1934,6 +1934,11 @@ body:has(.wound-dialog-backdrop) { overflow:hidden; }
 
 @media (width > 760px) {
   .mentoring-v2-primary > .mentoring-v2-offer-card { display:grid; grid-template-rows:auto 1fr; }
+  .mentoring-v2-primary:has(> [data-home-entry="blueprint"]) > #blueprint,
+  .mentoring-v2-primary:has(> [data-home-entry="circle-programm"]) > #circle-programm {
+    border-color:#a47b89;
+    box-shadow:0 0 0 2px #a47b89,0 24px 58px rgba(106,81,98,.24);
+  }
 }
 .mentoring-v2-offer-footer > strong { color:var(--mentoring-plum); font-family:var(--serif); font-size:2.3rem; font-weight:500; white-space:nowrap; }
 

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { Suspense } from "react";
 import { BlueprintRequestDialog } from "@/components/blueprint-request-dialog";
 import { HighTouchInfoDialog } from "@/components/high-touch-info-dialog";
+import { MentoringEntryHighlight } from "@/components/mentoring-entry-highlight";
 
 export const metadata: Metadata = {
   title: "Begleitung & Ausbildung",
@@ -67,6 +69,7 @@ export default function MentoringPage() {
     </section>
 
     <section className="mentoring-v2-primary shell" aria-label="Persönliche Begleitung und Ausbildung">
+      <Suspense fallback={null}><MentoringEntryHighlight /></Suspense>
       {primaryOffers.map((offer) => <article className="mentoring-v2-offer-card" id={offer.id} key={offer.id}>
         <div className="mentoring-v2-offer-image"><Image src={offer.image} alt={offer.title} fill sizes="(max-width: 760px) 100vw, 50vw" /></div>
         <div className="mentoring-v2-offer-copy">

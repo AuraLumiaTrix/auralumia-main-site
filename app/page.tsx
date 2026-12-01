@@ -6,8 +6,8 @@ import { links } from "@/lib/site-content";
 const heroPaths = [
   { label: "Erst mal herausfinden, was mich beschäftigt", href: links.navigator, external: true },
   { label: "Meine Me-Time mit Tarot, Meditation und Journaling gestalten", href: "/angebote" },
-  { label: "Mich persönlich begleiten lassen", href: "/mentoring#blueprint" },
-  { label: "Die Methode erlernen", href: "/mentoring#circle-programm" },
+  { label: "Mich persönlich begleiten lassen", href: "/mentoring?startseite=blueprint#blueprint" },
+  { label: "Die Methode erlernen", href: "/mentoring?startseite=circle-programm#circle-programm" },
 ];
 
 const journey = [
