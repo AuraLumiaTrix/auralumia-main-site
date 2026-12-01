@@ -5,7 +5,7 @@ import { links } from "@/lib/site-content";
 
 const heroPaths = [
   { label: "Erst mal herausfinden, was mich beschäftigt", href: links.navigator, external: true },
-  { label: "Meine Me-Time mit Tarot, Meditation und Journaling gestalten", href: "/angebote" },
+  { label: "Meine Me-Time mit Tarot, Meditation und Journaling wiederentdecken", href: "/angebote" },
   { label: "Mich persönlich begleiten lassen", href: "/mentoring?startseite=blueprint#blueprint" },
   { label: "Die Methode erlernen", href: "/mentoring?startseite=circle-programm#circle-programm" },
 ];
@@ -44,9 +44,12 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="about-home-followup shell">
+        <section className="about-home-followup shell" aria-labelledby="about-home-journey-title">
           <div className="about-home-beliefs">
-            <p className="about-home-belief">Ich glaube zutiefst daran, dass jeder Mensch heil und ganz wird, wenn er sich selbst findet.</p>
+            <header className="landing-section-heading landing-section-heading-centered">
+              <h2 id="about-home-journey-title">Deine Reise beginnen</h2>
+            </header>
+            <p className="about-home-belief">Ich glaube zutiefst daran, dass jeder Mensch ganz und heil wird, wenn er sich selbst findet.</p>
             <p className="about-home-mantra">„ICH BIN GANZ. ICH BIN HEIL. ICH BIN ENDLICH BEI MIR SELBST ANGEKOMMEN.“</p>
             <p className="about-home-hand">Mit AuraLumia® möchte ich dir liebevoll meine Hand reichen, damit du deinen Weg nicht allein gehen musst.</p>
           </div>
@@ -62,7 +65,7 @@ export default function Home() {
               })}
             </ul>
           </nav>
-        </div>
+        </section>
       </section>
 
       <section className="journey-section" aria-labelledby="journey-title">
