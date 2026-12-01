@@ -50,6 +50,7 @@ export default function Home() {
         <section className="about-home-followup shell" aria-labelledby="about-home-journey-title">
           <div className="about-home-beliefs">
             <header className="landing-section-heading landing-section-heading-centered">
+              <p className="landing-kicker">DIE EINLADUNG</p>
               <h2 id="about-home-journey-title">Deine Reise beginnen</h2>
             </header>
             <p className="about-home-belief">Ich glaube zutiefst daran, dass jeder Mensch ganz und heil wird, wenn er sich selbst findet.</p>
