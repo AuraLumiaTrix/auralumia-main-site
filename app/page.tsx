@@ -4,13 +4,13 @@ import { WoundExplorer } from "@/components/wound-explorer";
 import { links } from "@/lib/site-content";
 
 const heroPaths = [
-  { label: "Erst mal herausfinden, was mich beschäftigt", href: links.navigator, external: true },
+  { label: <><em>Erst mal herausfinden</em>, was mich beschäftigt</>, href: links.navigator, external: true },
   {
     label: <>Meine <em>Selbstliebe, Kraft und Weiblichkeit</em> mit Tarot, Meditation und Journaling wiederentdecken</>,
     href: "/angebote",
   },
-  { label: "Mich persönlich begleiten lassen", href: "/drei-monde-blueprint" },
-  { label: "Die Methode erlernen", href: "/neun-monde-aura-luminess" },
+  { label: <>Mich <em>persönlich</em> begleiten lassen</>, href: "/drei-monde-blueprint" },
+  { label: <>Die <em>Methode</em> erlernen</>, href: "/neun-monde-aura-luminess" },
 ];
 
 const journey = [
@@ -53,7 +53,7 @@ export default function Home() {
               <p className="landing-kicker">DIE EINLADUNG</p>
               <h2 id="about-home-journey-title">Deine Reise beginnen</h2>
             </header>
-            <p className="about-home-belief">Ich glaube zutiefst daran, dass jeder Mensch ganz und heil wird, wenn er sich selbst findet.</p>
+            <p className="about-home-belief">Ich glaube zutiefst daran, dass jeder Mensch ganz wird, wenn er sich selbst findet.</p>
             <p className="about-home-mantra">„ICH BIN GANZ. ICH BIN HEIL. ICH BIN ENDLICH BEI MIR SELBST ANGEKOMMEN.“</p>
             <p className="about-home-hand">Mit AuraLumia® möchte ich dir liebevoll meine Hand reichen, damit du deinen Weg nicht allein gehen musst.</p>
           </div>
