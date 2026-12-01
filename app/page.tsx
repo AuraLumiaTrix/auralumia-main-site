@@ -5,9 +5,12 @@ import { links } from "@/lib/site-content";
 
 const heroPaths = [
   { label: "Erst mal herausfinden, was mich beschäftigt", href: links.navigator, external: true },
-  { label: "Meine Me-Time mit Tarot, Meditation und Journaling wiederentdecken", href: "/angebote" },
-  { label: "Mich persönlich begleiten lassen", href: "/mentoring?startseite=blueprint#blueprint" },
-  { label: "Die Methode erlernen", href: "/mentoring?startseite=circle-programm#circle-programm" },
+  {
+    label: <>Meine <em>Selbstliebe, Kraft und Weiblichkeit</em> mit Tarot, Meditation und Journaling wiederentdecken</>,
+    href: "/angebote",
+  },
+  { label: "Mich persönlich begleiten lassen", href: "/drei-monde-blueprint" },
+  { label: "Die Methode erlernen", href: "/neun-monde-aura-luminess" },
 ];
 
 const journey = [
@@ -56,7 +59,7 @@ export default function Home() {
           <nav className="about-home-paths" aria-label="Dein Einstieg bei AuraLumia">
             <ul>
               {heroPaths.map(({ label, href, external }) => {
-                const content = <>{label}<span aria-hidden="true">›</span></>;
+                const content = <><span>{label}</span><span aria-hidden="true">›</span></>;
                 return (
                   <li key={href}>
                     {external ? <a href={href} target="_blank" rel="noopener noreferrer">{content}</a> : <Link href={href}>{content}</Link>}
