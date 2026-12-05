@@ -111,6 +111,11 @@ export default function SomaticKarmaPage() {
           </div>
           <WoundExplorer variant="method" />
           <p className="sk-wound-disclaimer">Spirituelle Reflexion und Coaching ersetzen keine medizinische, psychologische oder therapeutische Diagnose oder Behandlung.</p>
+          <section className="sk-wound-invitation" aria-labelledby="sk-wound-invitation-title">
+            <h3 id="sk-wound-invitation-title">Kennst du deinen Karmabedürfnistyp schon?</h3>
+            <p>Mit dem kostenlosen Somatic Karma® Navigator kannst du erkunden, welches Bedürfnis dich gerade besonders beschäftigt.</p>
+            <a className="sk-button sk-button-primary" href={links.navigator} target="_blank" rel="noopener noreferrer">Kostenlosen Selbsttest starten</a>
+          </section>
         </div>
       </section>
 

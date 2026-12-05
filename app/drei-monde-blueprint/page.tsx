@@ -60,10 +60,10 @@ const included = [
 ];
 
 const audience = [
-  { symbol: "◇", text: "du dich in einer Übergangsphase befindest" },
-  { symbol: "☾", text: "du Klarheit über deine nächsten Schritte suchst" },
-  { symbol: "✦", text: "du deine karmischen Muster besser verstehen möchtest" },
-  { symbol: "◌", text: "du dich drei Monate bewusst begleiten lassen willst" },
+  { symbol: "◇", text: "du wiederkehrende Glaubenssätze erkennen und verstehen möchtest, wie sie deine Entscheidungen prägen" },
+  { symbol: "☾", text: "du einengende Überzeugungen hinterfragen und dich schrittweise von ihnen lösen möchtest" },
+  { symbol: "✦", text: "du deine Erkenntnisse mit Meditation und Journaling in deinen Alltag integrieren möchtest" },
+  { symbol: "◌", text: "du in einer Übergangsphase Orientierung suchst und deine nächsten Schritte bewusst planen willst" },
 ];
 
 const months = [
@@ -121,7 +121,6 @@ export default function DreiMondeBlueprintPage() {
         <div className="blueprint-hero-copy">
           <p className="blueprint-kicker">SOMATIC KARMA® · ASTROLOGIE · PERSÖNLICHE BEGLEITUNG</p>
           <h1>Drei Monde<br />Blueprint</h1>
-          <strong className="blueprint-price">890 €</strong>
           <p className="blueprint-lede">Deine persönliche Roadmap für die nächsten drei Monate – mit persönlichem Call, Karma Code Analyse, 3-Monats-Plan, Meditationen, Journaling und der astrologischen Betrachtung eines passenden Zeitpunkts.</p>
           <BlueprintRequestDialog className="blueprint-button blueprint-button-primary" />
         </div>
@@ -151,6 +150,16 @@ export default function DreiMondeBlueprintPage() {
           <div className="blueprint-card-copy"><h3>{item.title}</h3><p>{item.text}</p></div>
         </article>)}
       </div>
+      <section className="blueprint-investment" aria-labelledby="blueprint-investment-title">
+        <div>
+          <h3 id="blueprint-investment-title">Deine Investition</h3>
+          <p>Der Preis umfasst den vollständigen Drei Monde Blueprint mit allen sechs Leistungen für deinen persönlichen Drei-Monats-Weg.</p>
+        </div>
+        <div className="blueprint-investment-action">
+          <strong className="blueprint-price">890 €</strong>
+          <BlueprintRequestDialog className="blueprint-button blueprint-button-primary" />
+        </div>
+      </section>
     </section>
 
     <section className="blueprint-audience" aria-labelledby="blueprint-audience-title">
@@ -158,7 +167,7 @@ export default function DreiMondeBlueprintPage() {
         <header className="blueprint-heading blueprint-heading-centered">
           <p className="blueprint-kicker">DEIN AKTUELLER MOMENT</p>
           <h2 id="blueprint-audience-title">Für wen ist der Blueprint?</h2>
-          <p>Der Drei Monde Blueprint kann zu dir passen, wenn du dir für deine nächste Etappe einen persönlichen, klaren Rahmen wünschst.</p>
+          <p>Im Drei Monde Blueprint nimmst du dir Zeit für ein Thema, das dich im Alltag immer wieder beschäftigt. Er passt zu dir, wenn …</p>
         </header>
         <div className="blueprint-audience-grid">{audience.map((item) => <article key={item.text}><span aria-hidden="true">{item.symbol}</span><p>{item.text}</p></article>)}</div>
       </div>

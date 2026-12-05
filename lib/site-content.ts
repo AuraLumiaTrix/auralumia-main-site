@@ -51,7 +51,7 @@ export const offerGroups: OfferGroup[] = [
       { name: "Mutternarbe · Urvertrauen", price: "47 €", image: "/products/anker-meditation.png", description: "Für Bindung, emotionale Sicherheit und die Rückkehr in einen inneren Rhythmus, der dich wirklich trägt.", status: "Coming soon" },
       { name: "Vaternarbe · Selbstbestimmung", price: "47 €", image: "/products/produktbild-audio-bundle.png", description: "Für klare Grenzen, eigene Regeln und Autonomie ohne permanenten inneren Widerstand.", status: "Coming soon" },
       { name: "Schuldnarbe · Empfangen", price: "47 €", image: "/products/somatic-audio-bundle.png", description: "Für Genussfähigkeit, materielle Fülle und das Erleben, dass du empfangen darfst, ohne dich schuldig zu fühlen.", status: "Coming soon" },
-      { name: "Schwesternarbe · Sichtbarkeit", price: "47 €", image: "/products/produktbild-narben-transformationskurs.png", description: "Für Berufung, gesunde Gleichrangigkeit und den Mut, deinen Platz sichtbar einzunehmen.", status: "Coming soon" },
+      { name: "Geschwisternarbe · Sichtbarkeit", price: "47 €", image: "/products/produktbild-narben-transformationskurs.png", description: "Für Berufung, gesunde Gleichrangigkeit und den Mut, deinen Platz sichtbar einzunehmen.", status: "Coming soon" },
       { name: "Alle vier Starter-Kits", price: "147 €", image: "/products/produktbild-audio-bundle.png", description: "Die vollständige Audio-Bibliothek für alle vier Narben – damit du auch wechselnde Dynamiken sicher begleiten kannst.", status: "Coming soon" },
     ],
   },

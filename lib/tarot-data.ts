@@ -509,11 +509,11 @@ export const tarotData: Record<string, TarotSuit> = {
         "overview": "",
         "light": "Verkörperte Ausstrahlung: Die eigene Wärme nährt, ohne sich kleiner zu machen.",
         "shadow": "Selbstzweifel oder Konkurrenz lassen Sichtbarkeit vom Blick anderer abhängen.",
-        "message": "Diese Karte lädt nicht zur Vorhersage ein, sondern zu einer bewussten Neuorientierung. Die Strahlende: Eine charismatische Person, die andere Menschen durch das eigene Licht erhebt (Integration der Schwester-/Brudernarbe).",
+        "message": "Diese Karte lädt nicht zur Vorhersage ein, sondern zu einer bewussten Neuorientierung. Die Strahlende: Eine charismatische Person, die andere Menschen durch das eigene Licht erhebt (Integration der Geschwisternarbe).",
         "mantra": "Richte dich auf. Wie fühlt sich Präsenz an, wenn niemand überstrahlt werden muss?",
         "architecture": "Andere Frauen strahlen lassen",
         "wound": "Die Frau, die andere Frauen klein macht oder als Konkurrenz sieht, um die eigene Unsicherheit zu kaschieren.",
-        "healing": "Die Strahlende: Eine charismatische Person, die andere Menschen durch das eigene Licht erhebt (Integration der Schwester-/Brudernarbe).",
+        "healing": "Die Strahlende: Eine charismatische Person, die andere Menschen durch das eigene Licht erhebt (Integration der Geschwisternarbe).",
         "ancestralMantra": "Ich hebe andere Frauen empor, indem ich selbst in meiner vollen Kraft strahle.",
         "id": "wands-13"
       },

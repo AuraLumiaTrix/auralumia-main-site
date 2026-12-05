@@ -9,7 +9,7 @@ type CardItem = { card: TarotCard; suit: Suit; index: number };
 const collections: Array<{ key: Suit; label: string; note: string; scar: string }> = [
   { key: "major", label: "Große Arkana", note: "Die Reise der Seele", scar: "22 Meistersäulen" },
   { key: "coins", label: "Münzen", note: "Erde · Verkörperung", scar: "Schuldnarbe" },
-  { key: "wands", label: "Stäbe", note: "Feuer · Schöpferkraft", scar: "Schwester-/Brudernarbe" },
+  { key: "wands", label: "Stäbe", note: "Feuer · Schöpferkraft", scar: "Geschwisternarbe" },
   { key: "cups", label: "Kelche", note: "Wasser · Gefühlswelt", scar: "Mutternarbe" },
   { key: "swords", label: "Schwerter", note: "Luft · Erkenntnis", scar: "Vaternarbe" },
 ];
